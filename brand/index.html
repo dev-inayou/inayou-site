@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>브랜드 자료 · Brand kit — (주)이나유 INAYOU</title>
+<meta name="description" content="(주)이나유 INAYOU 공식 로고(SVG·PNG)와 브랜드 컬러, 사용 가이드를 내려받을 수 있습니다. Download the official INAYOU logo files, colors and usage guide.">
+<link rel="canonical" href="https://inayou.io/brand/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="브랜드 자료 · Brand kit — INAYOU">
+<meta property="og:description" content="INAYOU 공식 로고와 브랜드 컬러 다운로드">
+<meta property="og:url" content="https://inayou.io/brand/">
+<meta property="og:image" content="https://inayou.io/og.png">
+<meta name="theme-color" content="#1C6E68">
+<link rel="icon" href="/brand/svg/inayou-symbol-color.svg" type="image/svg+xml">
+<style>
+  :root{
+    --ink:#161B22; --ink-soft:#2A313B; --slate:#5C6675; --slate-2:#828C99;
+    --paper:#FAF9F6; --surface:#FFFFFF; --line:#E7E4DD; --line-strong:#D8D4CB;
+    --b2b:#1C6E68; --b2b-soft:#E4F0EE; --b2b-ink:#0F3B37;
+    --b2c:#E05B33; --b2c-soft:#FBEAE2; --b2c-ink:#7A2A13;
+    --shadow:0 1px 2px rgba(22,27,34,.04), 0 12px 32px -12px rgba(22,27,34,.14);
+    --max:1160px; --radius:18px;
+    --sans:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --ink:#F1EFE9; --ink-soft:#D5D2CA; --slate:#9AA3B0; --slate-2:#727C89;
+      --paper:#0E1116; --surface:#161B22; --line:#252B34; --line-strong:#333B46;
+      --b2b:#4FC9BE; --b2b-soft:#123330; --b2b-ink:#B7ECE6;
+      --b2c:#FF8258; --b2c-soft:#331810; --b2c-ink:#FFC7AE;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 16px 40px -18px rgba(0,0,0,.7);
+    }
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.62;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+  @media (max-width:600px){.wrap{padding:0 16px}}
+  :focus-visible{outline:2px solid var(--b2b);outline-offset:3px;border-radius:4px}
+
+  header.nav{border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 82%,transparent);backdrop-filter:saturate(1.4) blur(14px);position:sticky;top:0;z-index:5}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:66px;gap:18px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .logo-mark{width:30px;height:30px;flex:none}
+  .brand .mark{font-weight:800;letter-spacing:.16em;font-size:1.02rem}
+  .brand .ko{font-size:.78rem;color:var(--slate)}
+  .back{font-size:.86rem;font-weight:600;border:1px solid var(--line-strong);padding:8px 16px;border-radius:999px;transition:border-color .18s,background .18s,color .18s}
+  .back:hover{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+
+  .eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--slate);display:inline-flex;align-items:center;gap:.6em}
+  .eyebrow::before{content:"";width:22px;height:1.5px;background:currentColor;opacity:.55}
+  .hero{padding:80px 0 56px;border-bottom:1px solid var(--line)}
+  .hero h1{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:800;letter-spacing:-.035em;line-height:1.1;margin-top:20px;text-wrap:balance}
+  .hero p{color:var(--slate);margin-top:18px;max-width:58ch;font-size:clamp(1rem,1.6vw,1.12rem)}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+  .btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--paper);font-weight:600;font-size:.96rem;padding:14px 22px;border-radius:14px;transition:transform .16s,opacity .16s}
+  .btn-primary:hover{transform:translateY(-2px);opacity:.94}
+  .btn-ghost{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-strong);font-weight:600;font-size:.96rem;padding:13px 20px;border-radius:14px;transition:border-color .16s}
+  .btn-ghost:hover{border-color:var(--ink)}
+
+  section.block{padding:72px 0;border-bottom:1px solid var(--line)}
+  .sec-head{margin-bottom:32px}
+  .sec-head h2{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:800;letter-spacing:-.03em;line-height:1.15;margin-top:12px}
+  .sec-head p{color:var(--slate);margin-top:10px;max-width:56ch}
+
+  .assets{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media (max-width:900px){.assets{grid-template-columns:1fr 1fr}}
+  @media (max-width:600px){.assets{grid-template-columns:1fr}}
+  .asset{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .stage{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+  .stage div{height:170px;display:flex;align-items:center;justify-content:center;padding:22px}
+  .stage .lt{background:#FFFFFF}
+  .stage .dk{background:#0E1116}
+  .stage img{max-width:100%;max-height:100%}
+  .asset.mono .stage .lt{background:#FAF9F6}
+  .meta{padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .meta h3{font-size:1.08rem;font-weight:800;letter-spacing:-.02em}
+  .meta h3 small{display:block;font-size:.8rem;font-weight:500;color:var(--slate);letter-spacing:0;margin-top:2px}
+  .dl{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+  .dl a{font-size:.8rem;font-weight:600;border:1px solid var(--line-strong);border-radius:999px;padding:6px 12px;transition:border-color .16s,color .16s;white-space:nowrap}
+  .dl a:hover{border-color:var(--b2b);color:var(--b2b)}
+  .dl a.dk{background:var(--paper)}
+
+  .colors{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media (max-width:760px){.colors{grid-template-columns:1fr}}
+  .sw{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface)}
+  .sw .chip{height:110px; box-shadow:inset 0 -1px 0 var(--line), inset 0 0 0 1px color-mix(in srgb,var(--ink) 8%,transparent)}
+  .sw .info{padding:16px 18px}
+  .sw b{display:block;font-size:1rem;font-weight:800}
+  .sw code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.84rem;color:var(--ink-soft)}
+  .sw span{display:block;font-size:.82rem;color:var(--slate);margin-top:4px}
+
+  .rules{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media (max-width:760px){.rules{grid-template-columns:1fr}}
+  .rule{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .rule h4{font-size:1rem;font-weight:700;display:flex;align-items:center;gap:8px}
+  .rule h4 i{font-style:normal;font-size:.72rem;font-weight:800;padding:3px 9px;border-radius:999px}
+  .rule.do h4 i{background:var(--b2b-soft);color:var(--b2b-ink)}
+  .rule.dont h4 i{background:var(--b2c-soft);color:var(--b2c-ink)}
+  .rule ul{margin-top:10px;padding-left:1.1em;color:var(--ink-soft);font-size:.92rem}
+  .rule li{margin-top:4px}
+  .en{color:var(--slate-2)}
+
+  footer{padding:40px 0;color:var(--slate-2);font-size:.84rem}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="INAYOU 홈">
+      <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" fill="none"><circle cx="15" cy="20" r="10" stroke="var(--b2b)" stroke-width="3"/><circle cx="25" cy="20" r="10" stroke="var(--b2c)" stroke-width="3"/><path d="M20 11.34A10 10 0 0 1 20 28.66A10 10 0 0 1 20 11.34Z" fill="var(--ink)"/></svg>
+      <span class="mark">INAYOU</span><span class="ko">(주)이나유</span>
+    </a>
+    <a class="back" href="/">홈으로 <span class="en">· Home</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Brand kit</span>
+      <h1>INAYOU 브랜드 자료</h1>
+      <p>공식 로고 파일과 브랜드 컬러를 내려받을 수 있습니다. 기사·제휴 자료·발표 자료에 이나유를 소개할 때 아래 파일을 그대로 사용해 주세요.<br><span class="en">Official INAYOU logo files and brand colors for press, partners and presentations.</span></p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="/brand/inayou-brand-kit.zip" download>전체 다운로드 (ZIP) &darr;</a>
+        <a class="btn-ghost" href="#logos">파일별 보기 <span class="en">· Browse files</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="logos">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Logo</span>
+        <h2>로고</h2>
+        <p>청록(B2B)과 코랄(B2C) 두 원이 겹친 자리 — 두 사업이 만나는 곳이 이나유입니다. 모든 파일은 투명 배경이며, SVG는 크기에 상관없이 선명합니다.<br><span class="en">Two rings — B2B teal and B2C coral — meet where INAYOU stands. All files have transparent backgrounds.</span></p>
+      </div>
+      <div class="assets">
+        <article class="asset">
+          <div class="stage"><div class="lt"><img src="png/inayou-logo-horizontal-color.png" alt="INAYOU 가로형 로고 (컬러)"></div><div class="dk"><img src="png/inayou-logo-horizontal-color-dark.png" alt="INAYOU 가로형 로고 (어두운 배경용)"></div></div>
+          <div class="meta"><h3>가로형 로고<small>Horizontal · 웹·문서 상단, 배너</small></h3>
+            <div class="dl"><a href="svg/inayou-logo-horizontal-color.svg" download>SVG</a><a href="png/inayou-logo-horizontal-color.png" download>PNG</a><a class="dk" href="svg/inayou-logo-horizontal-color-dark.svg" download>SVG · 어두운 배경</a><a class="dk" href="png/inayou-logo-horizontal-color-dark.png" download>PNG · 어두운 배경</a></div></div>
+        </article>
+        <article class="asset">
+          <div class="stage"><div class="lt"><img src="png/inayou-logo-vertical-color.png" alt="INAYOU 세로형 로고 (컬러)"></div><div class="dk"><img src="png/inayou-logo-vertical-color-dark.png" alt="INAYOU 세로형 로고 (어두운 배경용)"></div></div>
+          <div class="meta"><h3>세로형 로고<small>Vertical · 표지, 정사각 공간</small></h3>
+            <div class="dl"><a href="svg/inayou-logo-vertical-color.svg" download>SVG</a><a href="png/inayou-logo-vertical-color.png" download>PNG</a><a class="dk" href="svg/inayou-logo-vertical-color-dark.svg" download>SVG · 어두운 배경</a><a class="dk" href="png/inayou-logo-vertical-color-dark.png" download>PNG · 어두운 배경</a></div></div>
+        </article>
+        <article class="asset">
+          <div class="stage"><div class="lt"><img src="png/inayou-symbol-color.png" alt="INAYOU 심볼 (컬러)"></div><div class="dk"><img src="png/inayou-symbol-color-dark.png" alt="INAYOU 심볼 (어두운 배경용)"></div></div>
+          <div class="meta"><h3>심볼<small>Symbol · 프로필 사진, 아이콘</small></h3>
+            <div class="dl"><a href="svg/inayou-symbol-color.svg" download>SVG</a><a href="png/inayou-symbol-color.png" download>PNG</a><a class="dk" href="svg/inayou-symbol-color-dark.svg" download>SVG · 어두운 배경</a><a class="dk" href="png/inayou-symbol-color-dark.png" download>PNG · 어두운 배경</a></div></div>
+        </article>
+        <article class="asset mono">
+          <div class="stage"><div class="lt"><img src="png/inayou-logo-horizontal-mono-black.png" alt="INAYOU 가로형 로고 (검정 단색)"></div><div class="dk"><img src="png/inayou-logo-horizontal-mono-white.png" alt="INAYOU 가로형 로고 (흰색 단색)"></div></div>
+          <div class="meta"><h3>가로형 · 단색<small>Mono · 인쇄, 1도 사용</small></h3>
+            <div class="dl"><a href="svg/inayou-logo-horizontal-mono-black.svg" download>SVG 검정</a><a href="png/inayou-logo-horizontal-mono-black.png" download>PNG 검정</a><a class="dk" href="svg/inayou-logo-horizontal-mono-white.svg" download>SVG 흰색</a><a class="dk" href="png/inayou-logo-horizontal-mono-white.png" download>PNG 흰색</a></div></div>
+        </article>
+        <article class="asset mono">
+          <div class="stage"><div class="lt"><img src="png/inayou-logo-vertical-mono-black.png" alt="INAYOU 세로형 로고 (검정 단색)"></div><div class="dk"><img src="png/inayou-logo-vertical-mono-white.png" alt="INAYOU 세로형 로고 (흰색 단색)"></div></div>
+          <div class="meta"><h3>세로형 · 단색<small>Mono · 인쇄, 1도 사용</small></h3>
+            <div class="dl"><a href="svg/inayou-logo-vertical-mono-black.svg" download>SVG 검정</a><a href="png/inayou-logo-vertical-mono-black.png" download>PNG 검정</a><a class="dk" href="svg/inayou-logo-vertical-mono-white.svg" download>SVG 흰색</a><a class="dk" href="png/inayou-logo-vertical-mono-white.png" download>PNG 흰색</a></div></div>
+        </article>
+        <article class="asset mono">
+          <div class="stage"><div class="lt"><img src="png/inayou-symbol-mono-black.png" alt="INAYOU 심볼 (검정 단색)"></div><div class="dk"><img src="png/inayou-symbol-mono-white.png" alt="INAYOU 심볼 (흰색 단색)"></div></div>
+          <div class="meta"><h3>심볼 · 단색<small>Mono symbol</small></h3>
+            <div class="dl"><a href="svg/inayou-symbol-mono-black.svg" download>SVG 검정</a><a href="png/inayou-symbol-mono-black.png" download>PNG 검정</a><a class="dk" href="svg/inayou-symbol-mono-white.svg" download>SVG 흰색</a><a class="dk" href="png/inayou-symbol-mono-white.png" download>PNG 흰색</a></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Color</span>
+        <h2>브랜드 컬러</h2>
+      </div>
+      <div class="colors">
+        <div class="sw"><div class="chip" style="background:#1C6E68"></div><div class="info"><b>INAYOU Teal</b><code>#1C6E68 · RGB 28 110 104</code><span>B2B · 어두운 배경 #4FC9BE</span></div></div>
+        <div class="sw"><div class="chip" style="background:#E05B33"></div><div class="info"><b>INAYOU Coral</b><code>#E05B33 · RGB 224 91 51</code><span>B2C · 어두운 배경 #FF8258</span></div></div>
+        <div class="sw"><div class="chip" style="background:#161B22"></div><div class="info"><b>INAYOU Ink</b><code>#161B22 · RGB 22 27 34</code><span>심볼 중심·글자 · 어두운 배경 #F1EFE9</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Usage</span>
+        <h2>사용 가이드</h2>
+      </div>
+      <div class="rules">
+        <div class="rule do"><h4><i>DO</i> 이렇게 써 주세요</h4><ul>
+          <li>로고 주변에 심볼 높이의 ½ 이상 여백을 둡니다.</li>
+          <li>가로형은 높이 24px(인쇄 8mm) 이상으로 씁니다.</li>
+          <li>밝은 배경엔 컬러, 어두운 배경엔 '어두운 배경용' 파일을 씁니다.</li>
+          <li>사진 위나 1도 인쇄에는 단색 파일을 씁니다.</li></ul></div>
+        <div class="rule dont"><h4><i>DON'T</i> 하지 말아 주세요</h4><ul>
+          <li>비율을 늘이거나 눌러 변형하지 않습니다.</li>
+          <li>색을 바꾸거나 두 원의 순서를 바꾸지 않습니다.</li>
+          <li>그림자·외곽선·그라데이션 효과를 더하지 않습니다.</li>
+          <li>글자(INAYOU)를 다른 폰트로 다시 쓰지 않습니다.</li></ul></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 INAYOU Inc. (주)이나유.</span>
+    <a href="/">inayou.io</a>
+  </div>
+</footer>
+</body>
+</html>
