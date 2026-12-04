@@ -103,6 +103,15 @@
   .chips{display:flex;flex-wrap:wrap;gap:8px}
   .chip{font-size:.82rem;font-weight:600;color:var(--ink-soft);background:var(--surface);border:1px solid var(--line);padding:8px 13px;border-radius:999px}
   .edu-item{font-size:.95rem}.edu-item b{font-weight:700}.edu-item span{color:var(--slate);font-size:.85rem;margin-left:8px}
+  .cnews{list-style:none;border-top:1px solid var(--line)}
+  .cnews li{display:grid;grid-template-columns:86px auto 1fr;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+  .cnews time{color:var(--slate-2);font-size:.8rem;font-variant-numeric:tabular-nums}
+  .cnews .cn-s{font-size:.7rem;font-weight:700;color:var(--b2b-ink);background:var(--b2b-soft);border-radius:999px;padding:2px 8px;white-space:nowrap}
+  .cnews a{color:var(--ink);text-decoration:none}
+  .cnews a:hover{text-decoration:underline}
+  .cn-more{margin-top:12px;font-size:.84rem}
+  .cn-more a{color:var(--b2b);text-decoration:none;font-weight:600}
+  @media (max-width:620px){.cnews li{grid-template-columns:1fr;gap:4px}}
   .p-note{margin-top:40px;font-size:.82rem;color:var(--slate-2);border-top:1px solid var(--line);padding-top:18px}
   :focus-visible{outline:2px solid var(--b2b);outline-offset:3px;border-radius:5px}
 </style>
@@ -212,6 +221,19 @@
   $("signout").addEventListener("click", ()=> signOut(auth));
 
   function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+  // (주)이나유 서비스·새 소식은 inayou.io 공개 데이터(/data/*.json)에서 읽는다 — 매일 08:30 사이트 자동 업데이트가 프로필에도 그대로 반영된다.
+  async function withLiveCompany(d){
+    try{
+      const [S, N] = await Promise.all(["/data/services.json","/data/news.json"].map(u=>fetch(u,{cache:"no-cache"}).then(r=>{ if(!r.ok) throw new Error(u); return r.json(); })));
+      const order = [...S.divisions.b2b.services, ...S.divisions.b2c.services];
+      d = Object.assign({}, d);
+      d.services = order.map(k=>{ const v=S.services[k]; return { name: v.name + (v.sub && k!=="neupai" ? " · "+v.sub : ""), tag: (v.division==="b2c"?"B2C · ":"B2B · ")+v.kind,
+        url: "https://inayou.io"+v.path, image: v.image||"", desc: v.summary, metric: (v.stats||[]).map(x=>x.l+" "+x.n).join(" · ") }; });
+      d.companyNews = (N||[]).slice(0,6).map(n=>({ date:n.date, title:n.title, url:n.url, svc:(S.services[n.service]||{}).name||"이나유" }));
+      d.companyUpdated = (N&&N[0]&&N[0].addedAt) || "";
+    }catch(e){ /* 공개 데이터를 못 읽으면 Firestore 내용 그대로 */ }
+    return d;
+  }
   function render(d){
     const exp = (d.experience||[]).map(x=>`<div class="exp-item"><div class="exp-period">${esc(x.period)}</div><div><div class="exp-company">${esc(x.company)}</div><div class="exp-role">${esc(x.role)}</div><ul class="exp-points">${(x.points||[]).map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div></div>`).join("");
     const proj = (d.projects||[]).map(x=>`<div class="proj"><h3>${esc(x.title)}</h3><div class="d">${esc(x.desc)}</div><div class="s">${esc(x.stack)}</div><div class="r">${esc(x.result)}</div></div>`).join("");
@@ -231,6 +253,7 @@
       ${d.summary?`<section class="blk"><h2>Summary</h2><p class="summary">${esc(d.summary)}</p></section>`:""}
       ${hl?`<section class="blk"><h2>Highlights</h2><ul class="hl">${hl}</ul></section>`:""}
       ${svc?`<section class="blk"><h2>(주)이나유 · Selected Work</h2>${d.servicesIntro?`<p class="svc-intro">${esc(d.servicesIntro)}</p>`:""}<div class="svc-grid">${svc}</div></section>`:""}
+      ${(d.companyNews||[]).length?`<section class="blk"><h2>(주)이나유 · Latest</h2><ul class="cnews">${d.companyNews.map(n=>`<li><time>${esc(n.date.replace(/-/g,"."))}</time><span class="cn-s">${esc(n.svc)}</span><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></li>`).join("")}</ul><p class="cn-more"><a href="/news/">inayou.io 새 소식 전체 보기 →</a></p></section>`:""}
       ${exp?`<section class="blk"><h2>Experience</h2>${exp}</section>`:""}
       ${proj?`<section class="blk"><h2>Selected Projects</h2><div class="proj-grid">${proj}</div></section>`:""}
       ${cap?`<section class="blk"><h2>Capabilities</h2><div class="cap">${cap}</div></section>`:""}
@@ -245,7 +268,7 @@
   async function loadProfile(){
     try{
       const snap = await getDoc(doc(db,"content","profile"));
-      if(snap.exists()){ render(snap.data()); $("signout").style.display="inline-block"; show("profile"); }
+      if(snap.exists()){ render(await withLiveCompany(snap.data())); $("signout").style.display="inline-block"; show("profile"); }
       else { $("blockedMsg").textContent="프로필 콘텐츠가 아직 등록되지 않았습니다. 관리자에게 문의해 주세요."; show("blocked"); }
     }catch(e){
       // Firestore rules rejected (e.g. domain not allowed) or other error
