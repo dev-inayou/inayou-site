@@ -100,7 +100,7 @@ def footer():
       <div class="ft-cols">
         <div class="ft-col"><h5>B2B</h5>{b2b}</div>
         <div class="ft-col"><h5>B2C</h5>{b2c}</div>
-        <div class="ft-col"><h5>Company</h5><a href="/about/">회사소개</a><a href="/news/">새 소식</a><a href="{inquiry_href('서비스·제휴')}">문의</a><a href="/brand/">브랜드 자료</a></div>
+        <div class="ft-col"><h5>Company</h5><a href="/about/">회사소개</a><a href="/news/">새 소식</a><a href="{inquiry_href('서비스·제휴')}">문의</a><a href="/brand/">브랜드 자료</a><a href="/ir/">IR 자료</a></div>
       </div>
     </div>
     <div class="ft-biz">
@@ -259,7 +259,7 @@ def about_page():
         lis = "".join(f'<div class="feat"><span class="fi">{e(S[k]["kind"])}</span><h3><a href="{S[k]["path"]}">{e(S[k]["name"])} &rarr;</a></h3><p>{e(S[k]["tagline"])}</p></div>' for k in DIV[div]["services"])
         biz.append(f'<div><span class="division-tag {div}"><span class="sw"></span>{DIV[div]["label"]}</span><h3 style="font-size:1.3rem;font-weight:800;margin:14px 0 18px;letter-spacing:-.02em">{e(DIV[div]["title"])}</h3><div class="feat-grid" style="grid-template-columns:1fr">{lis}</div></div>')
     ch = "".join(f'<a href="{e(c["url"])}" target="_blank" rel="noopener">{e(c["name"])} ↗</a>' for c in C["channels"])
-    body = f"""{hero('b2b', 'About INAYOU', e(C['tagline']), e(C['intro']), f'<a class="btn-primary" href="{inquiry_href("서비스·제휴")}">문의하기 &rarr;</a><a class="btn-ghost" href="/brand/">브랜드 자료</a>', crumb_html([(None, '회사소개')]))}
+    body = f"""{hero('b2b', 'About INAYOU', e(C['tagline']), e(C['intro']), f'<a class="btn-primary" href="{inquiry_href("서비스·제휴")}">문의하기 &rarr;</a><a class="btn-ghost" href="/ir/">IR 자료</a><a class="btn-ghost" href="/brand/">브랜드 자료</a>', crumb_html([(None, '회사소개')]))}
 <section class="block tight">
   <div class="wrap">
     <div class="sec-head"><div><span class="eyebrow">Business</span><h2 style="margin-top:14px">사업 영역</h2></div><p>기업을 위한 B2B 솔루션과, 사람들의 일상을 위한 B2C 브랜드를 함께 만듭니다.</p></div>
