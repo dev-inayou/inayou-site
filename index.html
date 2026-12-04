@@ -349,7 +349,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .ft-inq:hover{border-color:var(--b2b); background:var(--b2b); color:var(--paper)}
   .ft-bottom{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-top:22px; padding-top:22px; border-top:1px solid var(--line); color:var(--slate-2); font-size:.82rem}
   .theme-toggle{background:none;border:1px solid var(--line-strong);color:var(--slate);border-radius:999px;padding:6px 13px;font-size:.8rem;cursor:pointer;font-family:inherit;transition:border-color .16s,color .16s}
-  .theme-toggle:hover{color:var(--ink);border-color:var(--ink)}
+  .theme-toggle:hover{color:var(--ink);border-color:var(--ink)}
+
   :focus-visible{outline:2px solid var(--b2b); outline-offset:3px; border-radius:4px}
 
   /* ---------- INQUIRY MODAL ---------- */
@@ -396,11 +397,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <span class="mark">INAYOU</span><span class="ko">(주)이나유</span>
     </a>
     <nav class="links">
-      <a href="#top" data-i18n="nav.about">회사소개</a>
-      <a href="#b2b" data-i18n="nav.b2b">B2B 사업</a>
-      <a href="#neupai">NeuPAI</a>
-      <a href="#b2c" data-i18n="nav.b2c">B2C 사업</a>
-      <a href="#approach" data-i18n="nav.approach">접근 방식</a>
+      <a href="/about/" data-i18n="nav.about">회사소개</a>
+      <a href="/b2b/" data-i18n="nav.b2b">B2B 사업</a>
+      <a href="/neupai/">NeuPAI</a>
+      <a href="/b2c/" data-i18n="nav.b2c">B2C 사업</a>
+      <a href="/news/" data-i18n="nav.news">새 소식</a>
     </nav>
     <div class="nav-right">
       <a class="lang-btn" id="langBtn" href="/en/" hreflang="en" lang="en">EN</a>
@@ -466,7 +467,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <span class="idx">B2B / 03</span>
         <h3>Unimate</h3>
         <span class="domain">unimates.io</span>
-        <p class="desc" data-i18n="card.unimate.d">수험생이 성적표보다 먼저 &lsquo;뭘 좋아하는지&rsquo;로 어울리는 학과를 찾는 취향 기반 학과 추천 서비스. 12문항 취향 문답 &rarr; 나의 유형 &rarr; 학과&middot;대학 추천 (22 수록 학과 &middot; 16 취향 유형 &middot; 10 파트너 대학).</p>
+        <p class="desc" data-i18n="card.unimate.d">수험생이 성적표보다 먼저 &lsquo;뭘 좋아하는지&rsquo;로 어울리는 학과를 찾는 취향 기반 학과 추천 서비스. 12문항 취향 문답 &rarr; 나의 유형 &rarr; 학과&middot;대학 추천 (30 수록 학과 &middot; 16 취향 유형 &middot; 11 파트너 대학).</p>
         <div class="foot"><span class="kind" data-i18n="card.unimate.k">취향 기반 학과 추천</span><span class="go" data-i18n="go.visit">서비스 보기 &rarr;</span></div>
       </a>
     </div>
@@ -651,19 +652,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="ft-cols">
         <div class="ft-col">
           <h5>B2B</h5>
-          <a href="https://dom-in-us.com" target="_blank" rel="noopener">Dominus · dom-in-us</a>
-          <a href="https://presfi.io" target="_blank" rel="noopener">Presfi</a>
-          <a href="https://unimates.io/" target="_blank" rel="noopener">Unimate</a>
-          <a href="#neupai">NeuPAI (SEO·AEO·GEO)</a>
+          <a href="/b2b/dominus/">Dominus · dom-in-us</a>
+          <a href="/b2b/presfi/">Presfi</a>
+          <a href="/b2b/unimate/">Unimate</a>
+          <a href="/neupai/">NeuPAI (SEO·AEO·GEO)</a>
         </div>
         <div class="ft-col">
           <h5>B2C</h5>
-          <a href="https://hansool.io" target="_blank" rel="noopener">한술 Hansool</a>
-          <a href="https://ktravelmate.com" target="_blank" rel="noopener">K-TravelMate</a>
+          <a href="/b2c/hansool/">한술 Hansool</a>
+          <a href="/b2c/ktravelmate/">K-TravelMate</a>
         </div>
         <div class="ft-col">
           <h5>Company</h5>
-          <a href="#top" data-i18n="ft.about">회사소개</a>
+          <a href="/about/" data-i18n="ft.about">회사소개</a>
+          <a href="/news/" data-i18n="ft.news">새 소식</a>
           <a href="#approach" data-i18n="ft.approach">접근 방식</a>
           <a href="#contact" data-i18n="ft.contact" onclick="openInquiry('서비스·제휴');return false;">문의</a>
           <a href="/brand/" data-i18n="ft.brand">브랜드 자료</a>
@@ -671,7 +673,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </div>
     </div>
     <div class="ft-biz">
-      <address class="ft-biz-info"><span data-i18n="ft.biz">(주)이나유 · 대표 공연수 · 사업자등록번호 871-81-03863</span><br><span data-i18n="ft.addr">서울특별시 종로구 자하문로 312-7, 301호 (홍지동)</span></address>
+      <address class="ft-biz-info"><span data-i18n="ft.biz">상호 (주)이나유 · 대표 공연수 · 사업자등록번호 871-81-03863 · 법인등록번호 110111-0955290</span><br><span data-i18n="ft.addr">서울특별시 종로구 자하문로 312-7, 301호 (홍지동)</span></address>
       <button class="ft-inq" type="button" onclick="openInquiry('서비스·제휴')" data-i18n="ft.inq">서비스·제휴 문의 &rarr;</button>
     </div>
     <div class="ft-bottom">
@@ -770,6 +772,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     document.body.style.overflow='hidden';
     var nm=form.elements['name']; if(nm) setTimeout(function(){ nm.focus(); }, 90);
   }
+  // 하위 페이지의 '문의하기'는 /?inquiry=<구분>#contact 로 들어온다
+  (function(){ var q=new URLSearchParams(location.search).get('inquiry'); if(q){ window.addEventListener('DOMContentLoaded',function(){ openInquiry(q); }); } })();
   function closeInquiry(){
     var m=document.getElementById('inquiryModal'); if(!m) return;
     m.classList.remove('open'); document.body.style.overflow='';
@@ -819,7 +823,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   // ---------- i18n ----------
   var I18N = {
     en: {
-      "nav.about":"About","nav.b2b":"B2B","nav.b2c":"B2C","nav.approach":"Approach","nav.cta":"Contact",
+      "nav.about":"About","nav.b2b":"B2B","nav.b2c":"B2C","nav.approach":"Approach","nav.news":"News","nav.cta":"Contact",
       "hero.h1":"With AI and data, brands get <span class=\"g\">discovered</span> and people get <span class=\"g\">connected</span>",
       "hero.lead":"INAYOU is a venture studio that plans and runs its own B2B and B2C services with AI and data. We help brands get discovered and trusted across search, media and AI answers, and connect people to the choice that fits their taste and moment.",
       "hero.chipB2b":"B2B <small>· Discovery · Reputation · Conversion</small>",
@@ -835,7 +839,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "card.dominus.k":"Reputation management",
       "card.presfi.d":"We grade Korean media by search authority (DR) and PR efficiency, and design PR that lasts in search and AI answers — feature articles built for SEO·GEO, not one-off press releases.",
       "card.presfi.k":"PR · Media intelligence",
-      "card.unimate.d":"A taste-based major finder for students: discover the majors that fit you by what you enjoy — before your grades. 12-question taste quiz → your type → major & university matches (22 majors · 16 taste types · 10 partner universities).",
+      "card.unimate.d":"A taste-based major finder for students: discover the majors that fit you by what you enjoy — before your grades. 12-question taste quiz → your type → major & university matches (30 majors · 16 taste types · 11 partner universities).",
       "card.unimate.k":"Taste-based major finder",
       "b2b.more":"For university admissions offices, the <b>Unimate admissions-conversion solution</b> (AI counseling · admission prediction · lead CRM) is available on request — <a href=\"#contact\" onclick=\"openInquiry('Unimate');return false;\">contact us</a>.",
       "go.visit":"Visit &rarr;",
@@ -906,7 +910,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "ft.desc":"A venture studio planning and operating B2B and B2C services with AI and data — brands get discovered, people get connected to what they want.",
       "ft.about":"About","ft.approach":"Approach","ft.contact":"Contact","ft.brand":"Brand kit",
       "ft.copy":"© 2026 INAYOU Inc. All rights reserved.",
-      "ft.biz":"INAYOU Inc. · CEO Kong Yeonsoo · Business Reg. No. 871-81-03863",
+      "ft.biz":"INAYOU Inc. · CEO Kong Yeonsoo · Business Reg. No. 871-81-03863 · Corporate Reg. No. 110111-0955290","ft.news":"News",
       "ft.addr":"301, 312-7 Jahamun-ro, Jongno-gu, Seoul, Republic of Korea",
       "ft.inq":"Business &amp; partnership inquiry &rarr;",
       "inq.type.partner":"Service · Partnership inquiry",

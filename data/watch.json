@@ -1,0 +1,121 @@
+{
+  "_comment": "매일 아침 tools/update-news.py 가 보는 곳. sitemaps: 새 URL 이 생기면 소식으로 올린다. stats: 서비스 첫 화면의 숫자가 바뀌면 소식으로 올리고 services.json 숫자도 고친다. naver: 네이버 뉴스 검색어(must 단어가 제목·요약에 있어야 채택).",
+  "maxPerServicePerDay": 2,
+  "services": {
+    "dominus": {
+      "sitemaps": [
+        "https://www.dom-in-us.com/sitemap.xml"
+      ],
+      "include": "/blog/\\d+$",
+      "exclude": "/blog/[1-6]$",
+      "label": "서비스 업데이트",
+      "stats": []
+    },
+    "presfi": {
+      "sitemaps": [
+        "https://presfi.io/sitemap.xml"
+      ],
+      "include": "/(insights|events|press|success)/",
+      "exclude": "",
+      "label": "서비스 업데이트",
+      "stats": [
+        {
+          "id": "media",
+          "page": "https://presfi.io/",
+          "re": "제휴 언론사 (\\d+)곳",
+          "fmt": "{}"
+        }
+      ],
+      "naver": [
+        {
+          "q": "presfi",
+          "must": [
+            "presfi",
+            "프레스파이"
+          ]
+        }
+      ]
+    },
+    "unimate": {
+      "sitemaps": [
+        "https://unimates.io/sitemap.xml"
+      ],
+      "include": "/magazine/[^/]+$",
+      "exclude": "",
+      "label": "입시 정보",
+      "stats": [
+        {
+          "id": "majors",
+          "page": "https://unimates.io/",
+          "re": "수록 학과\\s*\\|?\\s*(\\d+)",
+          "fmt": "{}"
+        },
+        {
+          "id": "partners",
+          "page": "https://unimates.io/",
+          "re": "파트너 대학\\s*\\|?\\s*(\\d+)",
+          "fmt": "{}"
+        }
+      ]
+    },
+    "hansool": {
+      "sitemaps": [
+        "https://hansool.io/sitemaps/stories.xml"
+      ],
+      "include": "^https://hansool\\.io/stories/[^/]+$",
+      "exclude": "/stories/daily-",
+      "label": "술 이야기",
+      "stats": [
+        {
+          "id": "liquors",
+          "page": "https://hansool.io/",
+          "re": "([\\d,]+)\\s*\\|?\\s*수록 한술",
+          "fmt": "{}"
+        },
+        {
+          "id": "breweries",
+          "page": "https://hansool.io/",
+          "re": "([\\d,]+)\\s*\\|?\\s*소개 양조장",
+          "fmt": "{}"
+        },
+        {
+          "id": "places",
+          "page": "https://hansool.io/",
+          "re": "([\\d,]+)\\s*\\|?\\s*만날 수 있는 곳",
+          "fmt": "{}"
+        }
+      ]
+    },
+    "ktravelmate": {
+      "sitemaps": [
+        "https://www.ktravelmate.com/sitemaps/blog_ko.xml"
+      ],
+      "include": "/ko/blog/[^/]+$",
+      "exclude": "",
+      "label": "여행 블로그",
+      "stats": []
+    }
+  },
+  "company": {
+    "naver": [
+      {
+        "q": "이나유",
+        "must": [
+          "이나유"
+        ],
+        "also": [
+          "한술",
+          "presfi",
+          "프레스파이",
+          "도미너스",
+          "dominus",
+          "유니메이트",
+          "unimate",
+          "K-TravelMate",
+          "케이트래블메이트",
+          "AI"
+        ]
+      }
+    ]
+  }
+}
