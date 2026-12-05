@@ -1,5 +1,27 @@
 [
   {
+    "id": "5342bf0db0",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-06",
+    "title": "한술 수록 한술 533 → 568",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 533에서 568(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-568",
+    "source": "지표 변화",
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "4773d4e263",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-06",
+    "title": "한술 만날 수 있는 곳 213 → 224",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 213에서 224(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-224",
+    "source": "지표 변화",
+    "addedAt": "2026-12-06"
+  },
+  {
     "id": "9c9c635881",
     "service": "ktravelmate",
     "kind": "post",
