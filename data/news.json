@@ -1,5 +1,38 @@
 [
   {
+    "id": "5966719756",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-07",
+    "title": "한술 수록 한술 568 → 595",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 568에서 595(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-595",
+    "source": "지표 변화",
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "f2f9951763",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-07",
+    "title": "한술 소개 양조장 45 → 46",
+    "summary": "hansool.io 첫 화면 기준으로 소개 양조장가 45에서 46(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-breweries-46",
+    "source": "지표 변화",
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "419bcc9799",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-07",
+    "title": "한술 만날 수 있는 곳 224 → 235",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 224에서 235(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-235",
+    "source": "지표 변화",
+    "addedAt": "2026-12-07"
+  },
+  {
     "id": "5342bf0db0",
     "service": "hansool",
     "kind": "stat",
@@ -20,6 +53,17 @@
     "url": "https://hansool.io#stat-places-224",
     "source": "지표 변화",
     "addedAt": "2026-12-06"
+  },
+  {
+    "id": "d45b3c78a7",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-05",
+    "title": "진도 1일 여행 코스｜신비의 바닷길과 죽림어촌체험마을 탐방",
+    "summary": "진도에서만 볼 수 있는 모세의 기적 신비의 바닷길과 죽림어촌체험마을, 접도 웰빙등산로를 포함한 7시간 코스. 자연과 문화가 어우러진 진도 남부 여행 가이드.",
+    "url": "https://www.ktravelmate.com/ko/blog/experiencing-the-miracle-of-moses-along-jindo-mysterious-sea-road",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-07"
   },
   {
     "id": "9c9c635881",
