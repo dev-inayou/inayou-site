@@ -1,5 +1,27 @@
 [
   {
+    "id": "9c7fe13069",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-08",
+    "title": "한술 수록 한술 595 → 619",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 595에서 619(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-619",
+    "source": "지표 변화",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "id": "4f464be3d5",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-08",
+    "title": "한술 만날 수 있는 곳 235 → 245",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 235에서 245(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-245",
+    "source": "지표 변화",
+    "addedAt": "2026-12-08"
+  },
+  {
     "id": "5966719756",
     "service": "hansool",
     "kind": "stat",
@@ -31,6 +53,17 @@
     "url": "https://hansool.io#stat-places-235",
     "source": "지표 변화",
     "addedAt": "2026-12-07"
+  },
+  {
+    "id": "cc0dbc1714",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-06",
+    "title": "여수 1일 여행 코스｜향일암, 금오도, 안도해변 드라이브 추천",
+    "summary": "여수에서 향일암, 금오도, 안도해변을 포함한 1일 여행 코스. 아름다운 자연과 바다 풍경, 해금강 유람선까지 즐기는 일정 안내.",
+    "url": "https://www.ktravelmate.com/ko/blog/boat-riding-driving-and-enjoying-yeosu",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-08"
   },
   {
     "id": "5342bf0db0",
