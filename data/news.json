@@ -1,5 +1,38 @@
 [
   {
+    "id": "99ba4116eb",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-09",
+    "title": "한술 수록 한술 619 → 650",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 619에서 650(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-650",
+    "source": "지표 변화",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "3a972ee27b",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-09",
+    "title": "한술 소개 양조장 46 → 48",
+    "summary": "hansool.io 첫 화면 기준으로 소개 양조장가 46에서 48(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-breweries-48",
+    "source": "지표 변화",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "354e17a51a",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-09",
+    "title": "한술 만날 수 있는 곳 245 → 257",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 245에서 257(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-257",
+    "source": "지표 변화",
+    "addedAt": "2026-12-09"
+  },
+  {
     "id": "9c7fe13069",
     "service": "hansool",
     "kind": "stat",
@@ -20,6 +53,17 @@
     "url": "https://hansool.io#stat-places-245",
     "source": "지표 변화",
     "addedAt": "2026-12-08"
+  },
+  {
+    "id": "9e6f337573",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-07",
+    "title": "해남 땅끝 1박2일 캠핑여행｜미황사·땅끝관광지·대죽마을 추천 코스",
+    "summary": "전남 해남 땅끝마을에서 즐기는 1박 2일 캠핑 여행 코스. 달마산 미황사, 땅끝관광지, 대죽마을 등 주요 명소와 송호리해변 오토캠핑장을 소개합니다.",
+    "url": "https://www.ktravelmate.com/ko/blog/camping-trip-at-the-land-end-of-the-korean-peninsula",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-09"
   },
   {
     "id": "5966719756",
