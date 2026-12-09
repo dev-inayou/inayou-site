@@ -1,5 +1,38 @@
 [
   {
+    "id": "06ba35d264",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-10",
+    "title": "한술 수록 한술 650 → 676",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 650에서 676(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-676",
+    "source": "지표 변화",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "116d6bd7da",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-10",
+    "title": "한술 소개 양조장 48 → 49",
+    "summary": "hansool.io 첫 화면 기준으로 소개 양조장가 48에서 49(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-breweries-49",
+    "source": "지표 변화",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "655f9e4f2f",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-10",
+    "title": "한술 만날 수 있는 곳 257 → 267",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 257에서 267(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-267",
+    "source": "지표 변화",
+    "addedAt": "2026-12-10"
+  },
+  {
     "id": "99ba4116eb",
     "service": "hansool",
     "kind": "stat",
@@ -31,6 +64,17 @@
     "url": "https://hansool.io#stat-places-257",
     "source": "지표 변화",
     "addedAt": "2026-12-09"
+  },
+  {
+    "id": "da19f9ae8a",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-08",
+    "title": "무주 1일 여행 코스｜칠연계곡·적상산성 호국사비·안국사 추천 일정",
+    "summary": "무주에서 칠연계곡의 자연 절경과 적상산성 호국사비, 안국사의 역사와 가을 단풍을 즐기는 1일 여행 코스 안내입니다. 자연과 역사를 함께 체험해보세요.",
+    "url": "https://www.ktravelmate.com/ko/blog/cooling-your-feet-in-the-valley-and-savoring-history-with-a-glass-of-wine",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-10"
   },
   {
     "id": "9c7fe13069",
