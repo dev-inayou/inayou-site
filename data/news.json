@@ -1,5 +1,38 @@
 [
   {
+    "id": "c2523fd6ba",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-11",
+    "title": "한술 수록 한술 676 → 705",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 676에서 705(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-705",
+    "source": "지표 변화",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "be7b7a61c7",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-11",
+    "title": "한술 소개 양조장 49 → 52",
+    "summary": "hansool.io 첫 화면 기준으로 소개 양조장가 49에서 52(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-breweries-52",
+    "source": "지표 변화",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "d38d005258",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-11",
+    "title": "한술 만날 수 있는 곳 267 → 276",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 267에서 276(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-276",
+    "source": "지표 변화",
+    "addedAt": "2026-12-11"
+  },
+  {
     "id": "06ba35d264",
     "service": "hansool",
     "kind": "stat",
@@ -31,6 +64,17 @@
     "url": "https://hansool.io#stat-places-267",
     "source": "지표 변화",
     "addedAt": "2026-12-10"
+  },
+  {
+    "id": "46df82c7ae",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-09",
+    "title": "경상남도 사천시 비봉내마을 1박2일 농촌체험 코스｜곤양향교·비봉내마을·다솔사",
+    "summary": "경상남도 사천시 비봉내마을에서 곤양향교, 비봉내마을 대나무 체험, 다솔사 방문 등 농촌체험과 전통문화를 즐기는 1박 2일 여행 코스입니다. 자연과 역사, 체험이 어우러진 일정으로 가족 여행에 추천합니다.",
+    "url": "https://www.ktravelmate.com/ko/blog/bibongnae-village-rural-experience-course-wellchon",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-11"
   },
   {
     "id": "99ba4116eb",
