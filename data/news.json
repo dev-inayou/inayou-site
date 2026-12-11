@@ -1,5 +1,38 @@
 [
   {
+    "id": "c7781efb9e",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-12",
+    "title": "한술 수록 한술 705 → 731",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 705에서 731(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-731",
+    "source": "지표 변화",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "33508ac48c",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-12",
+    "title": "한술 소개 양조장 52 → 53",
+    "summary": "hansool.io 첫 화면 기준으로 소개 양조장가 52에서 53(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-breweries-53",
+    "source": "지표 변화",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "85f4c3b9d1",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-12",
+    "title": "한술 만날 수 있는 곳 276 → 284",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 276에서 284(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-284",
+    "source": "지표 변화",
+    "addedAt": "2026-12-12"
+  },
+  {
     "id": "c2523fd6ba",
     "service": "hansool",
     "kind": "stat",
@@ -31,6 +64,17 @@
     "url": "https://hansool.io#stat-places-276",
     "source": "지표 변화",
     "addedAt": "2026-12-11"
+  },
+  {
+    "id": "ddb3a268f3",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-10",
+    "title": "영주 1일 여행 코스｜부석사·금성대군 신단·소수서원 탐방",
+    "summary": "경상북도 영주에서 부석사, 금성대군 신단, 소수서원을 포함한 1일 여행 코스. 역사와 자연을 함께 즐길 수 있는 영주의 명소를 소개합니다.",
+    "url": "https://www.ktravelmate.com/ko/blog/crossing-old-passes-of-yeongju-with-a-scholars-steps",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-12"
   },
   {
     "id": "06ba35d264",
