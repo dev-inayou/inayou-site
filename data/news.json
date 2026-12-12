@@ -1,5 +1,27 @@
 [
   {
+    "id": "7e5ded4d18",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-13",
+    "title": "한술 수록 한술 731 → 760",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 731에서 760(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-760",
+    "source": "지표 변화",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "83381a9547",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-13",
+    "title": "한술 만날 수 있는 곳 284 → 296",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 284에서 296(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-296",
+    "source": "지표 변화",
+    "addedAt": "2026-12-13"
+  },
+  {
     "id": "c7781efb9e",
     "service": "hansool",
     "kind": "stat",
@@ -31,6 +53,17 @@
     "url": "https://hansool.io#stat-places-284",
     "source": "지표 변화",
     "addedAt": "2026-12-12"
+  },
+  {
+    "id": "c0c46cab37",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-11",
+    "title": "충남 보령·서천 1박2일 여행 코스｜고향굴구이·금강하구둑·국립생태원",
+    "summary": "충남 보령과 서천에서 즐기는 1박 2일 여행 코스입니다. 고향굴구이 맛집부터 금강하구둑 철새 관찰, 국립생태원 생태 체험, 장항 솔숲 산책과 서천 이색체험마을까지 자연과 함께하는 여행을 소개합니다.",
+    "url": "https://www.ktravelmate.com/ko/blog/nestled-in-the-west-sea-and-staying-in-an-experience-village",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-13"
   },
   {
     "id": "c2523fd6ba",
