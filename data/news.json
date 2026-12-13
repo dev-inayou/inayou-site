@@ -1,5 +1,38 @@
 [
   {
+    "id": "6f2d0035c6",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-14",
+    "title": "한술 수록 한술 760 → 792",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 760에서 792(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-792",
+    "source": "지표 변화",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "3021779ed0",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-14",
+    "title": "한술 만날 수 있는 곳 296 → 311",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 296에서 311(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-311",
+    "source": "지표 변화",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "480625efa9",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-13",
+    "title": "괴산 1박2일 여행 코스｜화양서원·산막이옛길·성불산 산림휴양단지 추천 일정",
+    "summary": "괴산군의 자연과 역사를 만나는 1박 2일 여행 코스. 화양서원에서 조선시대 유적을 보고, 산막이옛길을 따라 걷고, 성불산 산림휴양단지에서 힐링하세요.",
+    "url": "https://www.ktravelmate.com/ko/blog/reciting-poems-by-the-clear-waters-of-hwayanggugok-welchon",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-14"
+  },
+  {
     "id": "7e5ded4d18",
     "service": "hansool",
     "kind": "stat",
@@ -20,6 +53,17 @@
     "url": "https://hansool.io#stat-places-296",
     "source": "지표 변화",
     "addedAt": "2026-12-13"
+  },
+  {
+    "id": "ad6ac2cbbc",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-12",
+    "title": "서천 자연주의 여행 코스｜이하복 가옥·서천식물예술원·신성리 갈대밭",
+    "summary": "서천군의 자연과 전통을 체험하는 6.5시간 코스. 이하복 가옥, 서천식물예술원, 한산모시관, 이상재 생가지, 신성리 갈대밭을 따라 걷는 자연주의 여행 일정입니다.",
+    "url": "https://www.ktravelmate.com/ko/blog/nature-first-travel-along-the-geumgang",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-14"
   },
   {
     "id": "c7781efb9e",
