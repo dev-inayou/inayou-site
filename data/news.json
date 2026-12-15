@@ -1,5 +1,49 @@
 [
   {
+    "id": "663eed216d",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-16",
+    "title": "한술 수록 한술 792 → 844",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 792에서 844(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-844",
+    "source": "지표 변화",
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "2232fe9316",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-16",
+    "title": "한술 소개 양조장 53 → 59",
+    "summary": "hansool.io 첫 화면 기준으로 소개 양조장가 53에서 59(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-breweries-59",
+    "source": "지표 변화",
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "60c03a04da",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-16",
+    "title": "한술 만날 수 있는 곳 311 → 333",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 311에서 333(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-333",
+    "source": "지표 변화",
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "14572db990",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-14",
+    "title": "충주 1일 시장과 역사 여행 코스｜반기문 생가마을·충주 자유시장·단호사",
+    "summary": "충주 남한강과 충주천 변의 재래시장과 반기문 생가마을, 충주 자유시장, 단호사를 둘러보는 1일 여행 코스. 충주의 역사와 삶을 느껴보세요.",
+    "url": "https://www.ktravelmate.com/ko/blog/stories-of-everyday-life-in-chungju-s-traditional-market",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-16"
+  },
+  {
     "id": "6f2d0035c6",
     "service": "hansool",
     "kind": "stat",
