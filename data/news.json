@@ -1,5 +1,49 @@
 [
   {
+    "id": "adbf21eb29",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-17",
+    "title": "한술 수록 한술 844 → 871",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 844에서 871(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-871",
+    "source": "지표 변화",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "53b26d2ac6",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-17",
+    "title": "한술 소개 양조장 59 → 64",
+    "summary": "hansool.io 첫 화면 기준으로 소개 양조장가 59에서 64(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-breweries-64",
+    "source": "지표 변화",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "88c114ac5b",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-17",
+    "title": "한술 만날 수 있는 곳 333 → 342",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 333에서 342(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-342",
+    "source": "지표 변화",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fd6d4dddba",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-16",
+    "title": "가평 1박2일 여행 코스｜쁘띠프랑스·에델바이스 스위스테마파크·청평호반",
+    "summary": "가평에서 만나는 유럽 테마 여행, 쁘띠프랑스와 에델바이스 스위스테마파크, 청평호반을 포함한 1박 2일 코스. 자연과 문화가 어우러진 특별한 여행을 계획해보세요.",
+    "url": "https://www.ktravelmate.com/ko/blog/a-taste-of-europe-in-gapyeong-unique-experience",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-17"
+  },
+  {
     "id": "663eed216d",
     "service": "hansool",
     "kind": "stat",
@@ -31,6 +75,17 @@
     "url": "https://hansool.io#stat-places-333",
     "source": "지표 변화",
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": "cdeffb87c1",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-15",
+    "title": "강원 화천군 안보 관광명소 당일 코스｜해산전망대·두타연·고성 통일전망타워",
+    "summary": "화천군과 인근 지역의 대표적인 안보 관광명소를 하루 만에 둘러보는 코스입니다. 해산전망대, 두타연, 고성 통일전망타워 등에서 자연과 평화의 의미를 느껴보세요.",
+    "url": "https://www.ktravelmate.com/ko/blog/a-compact-guide-to-the-best-security-dmz-sights",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-17"
   },
   {
     "id": "14572db990",
