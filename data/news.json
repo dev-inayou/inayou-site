@@ -1,5 +1,38 @@
 [
   {
+    "id": "19ef7a7d62",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-18",
+    "title": "한술 수록 한술 871 → 894",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 871에서 894(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-894",
+    "source": "지표 변화",
+    "addedAt": "2026-12-18"
+  },
+  {
+    "id": "c9c5a1dc7f",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-18",
+    "title": "한술 만날 수 있는 곳 342 → 344",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 342에서 344(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-344",
+    "source": "지표 변화",
+    "addedAt": "2026-12-18"
+  },
+  {
+    "id": "f350bcffb1",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-17",
+    "title": "서울 남산 문화놀이 5시간 코스｜남산국악당·남산케이블카·N서울타워",
+    "summary": "서울 중구 남산 일대에서 즐기는 문화 체험 코스입니다. 남산국악당, 남산케이블카, N서울타워, 오위장 김춘영 가옥까지 다양한 명소를 5시간 30분 동안 둘러보세요.",
+    "url": "https://www.ktravelmate.com/ko/blog/cultural-activities-centered-around-namsan",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-18"
+  },
+  {
     "id": "adbf21eb29",
     "service": "hansool",
     "kind": "stat",
