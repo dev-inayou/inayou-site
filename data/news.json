@@ -1,5 +1,38 @@
 [
   {
+    "id": "1c4ef0d473",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-19",
+    "title": "한술 수록 한술 894 → 918",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 894에서 918(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-918",
+    "source": "지표 변화",
+    "addedAt": "2026-12-19"
+  },
+  {
+    "id": "48836e8ece",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-19",
+    "title": "한술 만날 수 있는 곳 344 → 348",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 344에서 348(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-348",
+    "source": "지표 변화",
+    "addedAt": "2026-12-19"
+  },
+  {
+    "id": "bf3233f148",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-18",
+    "title": "창녕 우포늪과 의령 한우산 1일 여행 코스｜봉황대·일붕사·찰비계곡 추천",
+    "summary": "경상남도 창녕군과 의령군을 잇는 자연 친화적 1일 코스. 우포늪의 생태미와 의령 한우산의 봉황대, 일붕사, 찰비계곡을 따라 걷는 여행 일정 안내.",
+    "url": "https://www.ktravelmate.com/ko/blog/nature-filled-changnyeong-upo-wetland-and-uiryeong-hanwoo-mountain",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-19"
+  },
+  {
     "id": "19ef7a7d62",
     "service": "hansool",
     "kind": "stat",
