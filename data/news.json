@@ -1,5 +1,38 @@
 [
   {
+    "id": "746382bdbd",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-21",
+    "title": "한술 수록 한술 918 → 939",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 918에서 939(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-939",
+    "source": "지표 변화",
+    "addedAt": "2026-12-21"
+  },
+  {
+    "id": "03aa1e08da",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-21",
+    "title": "한술 만날 수 있는 곳 348 → 351",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 348에서 351(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-351",
+    "source": "지표 변화",
+    "addedAt": "2026-12-21"
+  },
+  {
+    "id": "b34c9e08ce",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-20",
+    "title": "서천 1박2일 여행 코스｜장항 도시탐험역·장항 스카이워크·서천 치유의 숲 추천 일정",
+    "summary": "충남 서천군에서 즐기는 1박2일 여행 코스. 장항 도시탐험역과 장미철길, 송림산림욕장, 장항 스카이워크, 서천 치유의 숲, 시간이 멈춘 마을을 따라 자연과 문화를 느껴보세요.",
+    "url": "https://www.ktravelmate.com/ko/blog/mountains-and-seas-wrapped-in-blue-full-of-healing",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-21"
+  },
+  {
     "id": "1381052b60",
     "service": "ktravelmate",
     "kind": "post",
