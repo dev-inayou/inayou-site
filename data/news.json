@@ -1,5 +1,38 @@
 [
   {
+    "id": "bf444fca68",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-22",
+    "title": "한술 수록 한술 939 → 966",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 939에서 966(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-966",
+    "source": "지표 변화",
+    "addedAt": "2026-12-22"
+  },
+  {
+    "id": "54caf56974",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-22",
+    "title": "한술 만날 수 있는 곳 351 → 358",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 351에서 358(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-358",
+    "source": "지표 변화",
+    "addedAt": "2026-12-22"
+  },
+  {
+    "id": "27ff8df3a2",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-21",
+    "title": "아산 1일 여행 코스｜외암리 민속마을·당림미술관·아산레일바이크",
+    "summary": "아산 외암리 민속마을의 전통과 자연, 당림미술관의 예술, 아산레일바이크와 파라다이스 스파 도고에서의 휴식을 아우르는 충남 아산 1일 여행 코스 안내.",
+    "url": "https://www.ktravelmate.com/ko/blog/playing-where-young-yi-sun-sin-dreamed-of-passing-the-exams",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-22"
+  },
+  {
     "id": "746382bdbd",
     "service": "hansool",
     "kind": "stat",
