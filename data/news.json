@@ -1,5 +1,38 @@
 [
   {
+    "id": "9235477204",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-23",
+    "title": "한술 수록 한술 966 → 995",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 966에서 995(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-995",
+    "source": "지표 변화",
+    "addedAt": "2026-12-23"
+  },
+  {
+    "id": "4226978565",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-23",
+    "title": "한술 만날 수 있는 곳 358 → 367",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 358에서 367(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-367",
+    "source": "지표 변화",
+    "addedAt": "2026-12-23"
+  },
+  {
+    "id": "75fc8a7b1d",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-22",
+    "title": "김포 1일 여행 코스｜한재당·김포국제조각공원·대명항·덕포진·장릉",
+    "summary": "김포의 주요 문화유산과 관광지를 하루에 둘러보는 여행 코스입니다. 한재당, 김포국제조각공원, 대명항, 덕포진, 장릉을 포함해 역사와 자연, 지역 문화를 깊이 있게 체험할 수 있습니다.",
+    "url": "https://www.ktravelmate.com/ko/blog/gimpo-culture-and-history-tour-dreaming-of-reunification",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-23"
+  },
+  {
     "id": "bf444fca68",
     "service": "hansool",
     "kind": "stat",
