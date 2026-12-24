@@ -1,5 +1,38 @@
 [
   {
+    "id": "abf5dc8adc",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-25",
+    "title": "한술 소개 양조장 64 → 135",
+    "summary": "hansool.io 첫 화면 기준으로 소개 양조장가 64에서 135(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-breweries-135",
+    "source": "지표 변화",
+    "addedAt": "2026-12-25"
+  },
+  {
+    "id": "f8cc2f0388",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-25",
+    "title": "한술 만날 수 있는 곳 374 → 375",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 374에서 375(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-375",
+    "source": "지표 변화",
+    "addedAt": "2026-12-25"
+  },
+  {
+    "id": "d350aa042d",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-24",
+    "title": "경기도 고양시 원당·파주 5시간 30분 여행 코스｜서삼릉·경기영어마을·프로방스 마을",
+    "summary": "경기도 고양시 원당과 파주 지역에서 서삼릉, 경기영어마을 파주캠프, 프로방스 마을을 포함한 5시간 30분 여행 코스. 역사와 문화, 예술을 두루 경험할 수 있는 일정입니다.",
+    "url": "https://www.ktravelmate.com/ko/blog/meeting-history-and-art-in-wondang-paju",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-25"
+  },
+  {
     "id": "90e0f67078",
     "service": "hansool",
     "kind": "stat",
@@ -20,6 +53,17 @@
     "url": "https://hansool.io#stat-places-374",
     "source": "지표 변화",
     "addedAt": "2026-12-24"
+  },
+  {
+    "id": "0c9d1c1ac7",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-23",
+    "title": "가평 1박2일 여행 코스｜청평호반과 유명산자연휴양림, 모곡밤벌유원지 추천 일정",
+    "summary": "경기도 가평군에서 즐기는 1박2일 여행 코스입니다. 청평호반의 아름다운 경치와 유명산 자연휴양림, 어비계곡, 모곡밤벌유원지 캠핑장까지 자연과 함께하는 힐링 여행을 소개합니다.",
+    "url": "https://www.ktravelmate.com/ko/blog/wellbeing-trip-around-cheongpyeong-lake-and-yumyeongsan",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-25"
   },
   {
     "id": "9235477204",
