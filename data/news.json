@@ -1,5 +1,49 @@
 [
   {
+    "id": "7fe740db38",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-26",
+    "title": "한술 수록 한술 739 → 736",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 739에서 736(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-736",
+    "source": "지표 변화",
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "7d31929530",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-26",
+    "title": "한술 소개 양조장 135 → 302",
+    "summary": "hansool.io 첫 화면 기준으로 소개 양조장가 135에서 302(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-breweries-302",
+    "source": "지표 변화",
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "4f352dfdd0",
+    "service": "hansool",
+    "kind": "post",
+    "date": "2026-12-25",
+    "title": "2027 설 선물 전통주 5병: 차례·부모님·처가별 가격과 주문 시기",
+    "summary": "차례상에 올릴 술은 왕주(1만 2,000원), 처가·시댁에는 명인 안동소주 세트(5만 500원)를 권합니다. 받는 사람별 다섯 병의 값과 상자 유무, 배송비를 비교하고 설 전에 받으려면 언제 주문할지 정리했습니다.",
+    "url": "https://hansool.io/stories/seollal-2027-gift-korean-drinks",
+    "source": "술 이야기",
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "f202f76c08",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2026-12-25",
+    "title": "안성 6시간 여행 코스｜죽주산성·매산리석불입상·칠장사 추천 일정",
+    "summary": "안성에서 6시간 동안 역사와 자연을 만끽하는 여행 코스. 죽주산성의 삼중 석성 산책, 매산리석불입상의 고요함, 그리고 칠장사의 문화재를 감상하며 특별한 하루를 보내세요.",
+    "url": "https://www.ktravelmate.com/ko/blog/cleansing-the-body-and-clearing-the-mind",
+    "source": "여행 블로그",
+    "addedAt": "2026-12-26"
+  },
+  {
     "id": "abf5dc8adc",
     "service": "hansool",
     "kind": "stat",
