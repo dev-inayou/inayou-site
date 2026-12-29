@@ -1,5 +1,27 @@
 [
   {
+    "id": "bb9d72f867",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2026-12-30",
+    "title": "한술 만날 수 있는 곳 374 → 369",
+    "summary": "hansool.io 첫 화면 기준으로 만날 수 있는 곳가 374에서 369(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-places-369",
+    "source": "지표 변화",
+    "addedAt": "2026-12-30"
+  },
+  {
+    "id": "931fe3e7b9",
+    "service": "unimate",
+    "kind": "post",
+    "date": "2026-12-29",
+    "title": "2027 수시 이월 인원 발표일: 대학별 정시 최종 모집인원 확인하는 법",
+    "summary": "2027 수시 이월 인원은 대학 입학처의 ‘정시 최종 모집인원’ 공지에서 확인합니다. 연세대·한양대·중앙대 등 대학별 발표일, 이월 인원이 더해지는 전형, 작년에 실제로 늘어난 인원을 모집요강과 입학처 공지에서 확인해 정리했습니다.",
+    "url": "https://unimates.io/magazine/susi-iwol-jeongsi-2027",
+    "source": "입시 정보",
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": "cd2a3f7aad",
     "service": "unimate",
     "kind": "post",
