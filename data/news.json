@@ -1,5 +1,49 @@
 [
   {
+    "id": "d2978b2dd1",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2027-01-02",
+    "title": "한술 수록 한술 736 → 728",
+    "summary": "hansool.io 첫 화면 기준으로 수록 한술가 736에서 728(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-liquors-728",
+    "source": "지표 변화",
+    "addedAt": "2027-01-02"
+  },
+  {
+    "id": "06abd81f37",
+    "service": "hansool",
+    "kind": "stat",
+    "date": "2027-01-02",
+    "title": "한술 소개 양조장 302 → 300",
+    "summary": "hansool.io 첫 화면 기준으로 소개 양조장가 302에서 300(으)로 바뀌었습니다.",
+    "url": "https://hansool.io#stat-breweries-300",
+    "source": "지표 변화",
+    "addedAt": "2027-01-02"
+  },
+  {
+    "id": "073d3d42f9",
+    "service": "unimate",
+    "kind": "post",
+    "date": "2027-01-01",
+    "title": "대전보건대 기숙사 2027: 생활관 네 곳 비용과 정시 합격자 신청 기간",
+    "summary": "대전보건대 기숙사 네 곳의 2027학년도 1학기 비용과 대상, 선발 기준을 정리했습니다. 정시 합격자는 2월 1일부터 9일까지 신청하고, 기숙사비와 등록금을 같은 주에 냅니다.",
+    "url": "https://unimates.io/magazine/daejeon-health-dormitory-2027",
+    "source": "입시 정보",
+    "addedAt": "2027-01-02"
+  },
+  {
+    "id": "a7c29646b9",
+    "service": "ktravelmate",
+    "kind": "post",
+    "date": "2027-01-01",
+    "title": "영광 1박2일 여행 코스｜내산서원·백제불교최초도래지·칠산타워",
+    "summary": "영광의 유서 깊은 불교 역사와 자연을 만나는 1박2일 여행 코스. 내산서원, 백제불교최초도래지, 칠산타워를 중심으로 한 알찬 일정 안내.",
+    "url": "https://www.ktravelmate.com/ko/blog/exploring-yeonggwang-historic-buddhist-sites-and-beautiful-nature",
+    "source": "여행 블로그",
+    "addedAt": "2027-01-02"
+  },
+  {
     "id": "105b90c0f3",
     "service": "unimate",
     "kind": "post",
